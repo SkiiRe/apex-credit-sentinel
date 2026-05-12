@@ -1,0 +1,165 @@
+{
+  "winning_model": "Logistic Regression",
+  "metrics": {
+    "AUC_ROC": 0.828,
+    "Accuracy": 0.743,
+    "Precision": 0.89,
+    "Recall": 0.725,
+    "False_Positive_Rate": 0.213,
+    "Profitability_USD": 335523.0,
+    "TP": 153.0,
+    "FP": 19.0,
+    "TN": 70.0,
+    "FN": 58.0
+  },
+  "features": [
+    "age",
+    "monthly_income_usd",
+    "employment_years",
+    "existing_debts_usd",
+    "loan_amount_usd",
+    "loan_term_months",
+    "credit_score",
+    "num_dependents",
+    "education_level",
+    "has_collateral",
+    "app_session_minutes_monthly",
+    "utility_payment_latency_days",
+    "mobile_money_txns_monthly",
+    "social_sentiment_score",
+    "overdraft_freq_6m",
+    "avg_balance_volatility",
+    "gps_workplace_consistency",
+    "loyalty_years_with_bank",
+    "network_credit_score_avg",
+    "ecommerce_purchase_diversity"
+  ],
+  "numeric_features": [
+    "age",
+    "monthly_income_usd",
+    "employment_years",
+    "existing_debts_usd",
+    "loan_amount_usd",
+    "loan_term_months",
+    "credit_score",
+    "num_dependents",
+    "has_collateral",
+    "app_session_minutes_monthly",
+    "utility_payment_latency_days",
+    "mobile_money_txns_monthly",
+    "social_sentiment_score",
+    "overdraft_freq_6m",
+    "avg_balance_volatility",
+    "gps_workplace_consistency",
+    "loyalty_years_with_bank",
+    "network_credit_score_avg",
+    "ecommerce_purchase_diversity"
+  ],
+  "categorical_features": [
+    "education_level"
+  ],
+  "education_options": [
+    "Bachelor",
+    "Diploma",
+    "HighSchool",
+    "Master"
+  ],
+  "training_default_rate": 0.295,
+  "feature_ranges": {
+    "age": {
+      "min": 21.0,
+      "max": 64.0,
+      "median": 43.0
+    },
+    "monthly_income_usd": {
+      "min": 180.07,
+      "max": 7695.33,
+      "median": 1341.975
+    },
+    "employment_years": {
+      "min": 0.0,
+      "max": 17.7,
+      "median": 5.9
+    },
+    "existing_debts_usd": {
+      "min": 0.28,
+      "max": 11601.15,
+      "median": 1074.8249999999998
+    },
+    "loan_amount_usd": {
+      "min": 539.96,
+      "max": 24976.48,
+      "median": 12388.305
+    },
+    "loan_term_months": {
+      "min": 6.0,
+      "max": 48.0,
+      "median": 21.0
+    },
+    "credit_score": {
+      "min": 300.0,
+      "max": 850.0,
+      "median": 642.0
+    },
+    "num_dependents": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 3.0
+    },
+    "has_collateral": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "app_session_minutes_monthly": {
+      "min": 2.0,
+      "max": 183.0,
+      "median": 39.3
+    },
+    "utility_payment_latency_days": {
+      "min": 0.0,
+      "max": 38.2,
+      "median": 2.8
+    },
+    "mobile_money_txns_monthly": {
+      "min": 9.0,
+      "max": 39.0,
+      "median": 22.0
+    },
+    "social_sentiment_score": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.549
+    },
+    "overdraft_freq_6m": {
+      "min": 0.0,
+      "max": 7.0,
+      "median": 1.0
+    },
+    "avg_balance_volatility": {
+      "min": 0.006,
+      "max": 1.757,
+      "median": 0.306
+    },
+    "gps_workplace_consistency": {
+      "min": 0.222,
+      "max": 0.989,
+      "median": 0.7195
+    },
+    "loyalty_years_with_bank": {
+      "min": 0.0,
+      "max": 20.0,
+      "median": 1.9
+    },
+    "network_credit_score_avg": {
+      "min": 437.0,
+      "max": 850.0,
+      "median": 642.0
+    },
+    "ecommerce_purchase_diversity": {
+      "min": 0.0,
+      "max": 24.0,
+      "median": 12.0
+    }
+  }
+}

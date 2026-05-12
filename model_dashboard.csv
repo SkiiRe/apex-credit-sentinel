@@ -1,0 +1,4 @@
+Model,AUC_ROC,Accuracy,Precision,Recall,False_Positive_Rate,Profitability_USD,TP,FP,TN,FN
+Logistic Regression,0.828,0.743,0.89,0.725,0.213,335523.0,153,19,70,58
+Decision Tree,0.69,0.627,0.828,0.592,0.292,112533.0,125,26,63,86
+Random Forest,0.8,0.723,0.817,0.782,0.416,181897.0,165,37,52,46
