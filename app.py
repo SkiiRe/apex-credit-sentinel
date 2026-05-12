@@ -169,7 +169,7 @@ PROFILES = {
         # On paper looks weak: low credit score, thin file, no collateral,
         # short employment, high existing debt, large loan request
         age=27, monthly_income_usd=1000, employment_years=0.8,
-        existing_debts_usd=4000, loan_amount_usd=14000, loan_term_months=30,
+        existing_debts_usd=4000, loan_amount_usd=14000, loan_term_months=36,
         credit_score=505, num_dependents=3, education_level='HighSchool',
         has_collateral=0,
         # But behavioral signals are excellent: 6 years with us, perfectly
@@ -203,8 +203,10 @@ with st.sidebar.form("intake_form"):
                                           value=float(p.get('existing_debts_usd', 1500)))
     loan_amount_usd = st.number_input("Loan amount requested (USD)", 500.0, 50000.0,
                                        value=float(p.get('loan_amount_usd', 5000)))
-    loan_term_months = st.selectbox("Loan term (months)", [6, 12, 18, 24, 36, 48],
-                                     index=[6,12,18,24,36,48].index(p.get('loan_term_months', 24)))
+    _term_options = [6, 12, 18, 24, 36, 48]
+    _term_default = p.get('loan_term_months', 24)
+    _term_index = _term_options.index(_term_default) if _term_default in _term_options else 3
+    loan_term_months = st.selectbox("Loan term (months)", _term_options, index=_term_index)
     credit_score = st.number_input("Credit score", 300, 850,
                                     value=int(p.get('credit_score', 640)))
     num_dependents = st.number_input("Number of dependents", 0, 10,
